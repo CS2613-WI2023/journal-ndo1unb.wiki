@@ -5,8 +5,13 @@ I intend to write this journal such that someone studying CS2613 would find read
 
 # Syntax & semantics
 Here are some things I have noticed along the way while writing Python code:
-- Semicolons (;) are optional. Unlike Java and C, it is not required of you to denote the end of a line of code with a ';'. 
-
+- Semicolons (;) are optional. Unlike Java and C, it is not required of you to denote the end of a line of code with a ';'. This does not mean the semicolon is rendered completely useless and redundant, however. If you have many short lines of code and you feel that having them all on one line would be easier to read, the semicolon can certainly help you.
+```
+print("Oh")
+print("boy")
+print("yeah")
+```
+...can be written as `print("Oh"); print("boy"); print("yeah")` in one line, and the code would still work as intended.
 # Data structures & libraries
 ## Data types
 
