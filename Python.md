@@ -5,6 +5,9 @@ I intend to write this journal such that someone studying CS2613 would find read
 
 # Syntax & semantics
 Here are some things I have noticed along the way while writing Python code:
+
+- **No boilerplate code!** You don't have to remember a specific sequence of keywords to start a new file, unlike Java. Your fresh Python file can have a single line of code in it (say `print("Hello, World!")`) and it will work. This might not be a big deal, but in my opinion, this makes Python much easier to approach as a programming language than Java, and many will appreciate this simplicity as I did.
+
 - **Semicolons (;) are optional.** Unlike Java and C, it is not required of you to denote the end of a line of code with a ';'. This does not mean the semicolon is rendered completely useless and redundant, however. If you have many short lines of code and you feel that having them all on one line would be easier to read, the semicolon can certainly help you.
 ```
 print("Oh")
@@ -13,7 +16,9 @@ print("yeah")
 ```
 ...can be written as `print("Oh"); print("boy"); print("yeah")` in one line, and the code would still work as intended.
 
-- **No boilerplate code!** You don't have to remember a specific sequence of keywords to start a new file, unlike Java. Your fresh Python file can have a single line of code in it (say `print("Hello, World!")`) and it will work. This might not be a big deal, but in my opinion, this makes Python much easier to approach as a programming language than Java, and many will appreciate this simplicity as I did.
+- **Indentation matters.** In my mind, this is the catch to not needing semicolons, although it would not matter if you indent your code properly no matter the programming language.
+
+- **No need to declare variable type (not really).** As long as you follow the syntax of a given variable type, like using quotes for strings or `[]` for lists, you should be good to go. Something like `name = "Brendan Fraser"` would be acceptable and Python will understand that this is a string.
 
 # Data structures & libraries
 ## Data types
