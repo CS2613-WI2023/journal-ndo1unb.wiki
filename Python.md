@@ -23,16 +23,26 @@ In my mind, this is the catch to not needing semicolons, although it would not m
 
 ### **No need to declare variable type (not really).**
 As long as you follow the syntax of a given variable type, like using quotes for strings or `[]` for lists, you should be good to go. Something like `name = "Brendan Fraser"` would be acceptable and Python will understand that this is a string. For custom/programmer-defined data types, an object is usually constructed with the syntax:
+
 `item = Name(<attributes, if any>)`, with `Name` being the custom type.
 
 # Data structures & libraries
 ## Data types
 
 ### Lists
-Perhaps my favourite thing about Python. I find this data type really versatile, and I used these quite liberally in the Python coding assignment for this course. More information can be found [here.](https://www.w3schools.com/python/python_lists.asp)
-### Dictionaries
+Perhaps my favourite thing about Python. I find this data type really versatile, and I used these quite liberally in the Python coding assignment for this course.
 
-###Tuples
+More information about them can be found [here.](https://www.w3schools.com/python/python_lists.asp)
+
+### Dictionaries
+I refer to them as **dicts**. You give a real-life dictionary a word and you find its meaning attached to it in the dictionary. These are more or less the same: you give the dictionary a key, and it spits out the corresponding value. This corresponding value is not restricted to lengthy definitions like real-life dictionaries, however - the value can be an int or float, a list, or even another dictionary!
+
+More information about them can be found [here.](https://www.w3schools.com/python/python_dictionaries.asp)
+
+### Tuples
+Being non-mutable, I have yet to find a use case suitable for them in my code. In other words, I avoid them like the plague (for now).
+
+More information about them can be found [here.](https://www.w3schools.com/python/python_tuples.asp)
 
 # Supported paradigms
 
