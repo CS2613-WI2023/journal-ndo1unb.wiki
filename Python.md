@@ -3,6 +3,8 @@ As of now, I am only an average student with some prior encounters with Java & C
 
 I intend to write this journal such that someone studying CS2613 would find reading it at least more helpful than not.
 
+Side note: I did get into SwE to avoid having to write, but it seems I can run no more now. My apologies if this journal entry is not up to par in terms of formality or quality. Feedback is appreciated!
+
 # Syntax & semantics
 Here are some things I have noticed along the way while writing Python code:
 
@@ -45,6 +47,14 @@ Being non-mutable, I have yet to find a use case suitable for them in my code. I
 More information about them can be found [here.](https://www.w3schools.com/python/python_tuples.asp)
 
 # Supported paradigms
+As defined by [this answer on Stack Overflow,](https://stackoverflow.com/questions/6295148/what-is-the-opposite-of-oop) there are 4 main coding paradigms: functional, imperative, logical, and object-oriented. I would say that Python supports all four.
+
+## Functional programming
+This is what I think of when someone mentions programming or coding out of the blue. Python supports it well.
+
+## Object-oriented programming (OOP)
+While Java is arguably better known as the language for OOP, Python does support creating custom classes, as well as inheritance.
+
 
 
 # Under-the-hood
