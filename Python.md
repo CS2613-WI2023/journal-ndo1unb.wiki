@@ -22,9 +22,8 @@ print("yeah")
 In my mind, this is the catch to not needing semicolons, although it would not matter if you indent your code properly no matter the programming language.
 
 ### **No need to declare variable type (not really).**
-As long as you follow the syntax of a given variable type, like using quotes for strings or `[]` for lists, you should be good to go. Something like `name = "Brendan Fraser"` would be acceptable and Python will understand that this is a string.
-
-For custom/programmer-defined data types, an object is usually constructed with the syntax `item = Name(<attributes, if any>)`, with `Name` being the custom type.
+As long as you follow the syntax of a given variable type, like using quotes for strings or `[]` for lists, you should be good to go. Something like `name = "Brendan Fraser"` would be acceptable and Python will understand that this is a string. For custom/programmer-defined data types, an object is usually constructed with the syntax:
+`item = Name(<attributes, if any>)`, with `Name` being the custom type.
 
 # Data structures & libraries
 ## Data types
