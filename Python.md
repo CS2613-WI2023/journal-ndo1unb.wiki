@@ -52,6 +52,12 @@ As defined by [this answer on Stack Overflow,](https://stackoverflow.com/questio
 ## Functional programming
 This is what I think of when someone mentions programming or coding out of the blue. Python supports it well.
 
+## Imperative programming
+Instructions to the machine. I would say C does it better.
+
+## Logic/relational programming
+Python does support it using additional libraries, according to [here](https://stackoverflow.com/questions/1917607/relational-logic-programming-in-python).
+
 ## Object-oriented programming (OOP)
 While Java is arguably better known as the language for OOP, Python does support creating custom classes, as well as inheritance.
 
