@@ -12,6 +12,9 @@ print("boy")
 print("yeah")
 ```
 ...can be written as `print("Oh"); print("boy"); print("yeah")` in one line, and the code would still work as intended.
+
+- **No boilerplate code!** You don't have to remember a specific sequence of keywords to start a new file, unlike Java. Your fresh Python file can have a single line of code in it (say `print("Hello, World!")`) and it will work. This might not be a big deal, but in my opinion, this makes Python much easier to approach as a programming language than Java, and many will appreciate this simplicity as I did.
+
 # Data structures & libraries
 ## Data types
 
