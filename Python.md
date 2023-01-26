@@ -23,6 +23,12 @@ print("yeah")
 # Data structures & libraries
 ## Data types
 
+###Lists
+Perhaps my favourite thing about Python. I find this data type really versatile, and I used these quite liberally in the Python coding assignment for this course. More information can be found [here.](https://www.w3schools.com/python/python_lists.asp)
+###Dictionaries
+
+###Tuples
+
 # Supported paradigms
 
 
