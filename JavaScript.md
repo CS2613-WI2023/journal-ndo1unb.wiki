@@ -65,4 +65,4 @@ As a language with "Java" in its name, JS supports object-oriented programming w
 
 
 # Under-the-hood
-JavaScript is an interpreted language (like Java). As the name implies, the language is used for scripts. Also like Java, it uses garbage collection for memory management. As the many facets of web development require the use of multiple programming languages, JavaScript seems to handle non-JS programs well, given that it is still an actively used programming language.
+JavaScript is an interpreted language (like Java). As the name implies, the language is used for scripts. Also like Java, it uses garbage collection for memory management. As the many facets of web development require the use of multiple programming languages, JavaScript seems to handle non-JS stuff well, given that it is still an actively used programming language.
