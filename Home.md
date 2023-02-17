@@ -2,7 +2,7 @@
 
 [Python](https://github.com/CS2613-WI2023/journal-ndo1unb/wiki/Python)
 
-JavaScript
+[JavaScript/Node.js](https://github.com/CS2613-WI2023/journal-ndo1unb/wiki/JavaScript)
 
 Racket
 
