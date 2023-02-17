@@ -35,7 +35,10 @@ However, if something unexpected occurs, the Promise is said to be "rejected" an
 More information on Promises can be found [here.](https://www.w3schools.com/Js/js_promise.asp)
 
 ## Libraries
-Importing libraries are always helpful as they allow you to do many other things with your code. For example, reading data from a file. File I/O is done using the `fs` library, which we can use by adding the following line of code:
+Importing libraries are always helpful as they allow you to do many other things with your code. For example, reading data from a file. 
+
+### File I/O
+File I/O is done using the `fs` library, which we can use by adding the following line of code:
 
 ```javascript
 import * as fs from 'fs';
