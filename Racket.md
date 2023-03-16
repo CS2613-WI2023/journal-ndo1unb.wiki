@@ -20,7 +20,50 @@ Jokes aside, writing functions in my experience often involves a lot of nesting 
 Anonymous functions ([lambda expressions](https://docs.racket-lang.org/guide/lambda.html)) are no-name functions (who would have thought?) that you use normally in the same line of code. When named functions alone can overwhelm you with parentheses, you would rather not name functions that you expect to use only once.
 
 # Data structures & libraries
+## Data structures
+[This table](https://beautifulracket.com/explainer/data-structures.html) gives a good enough summary of the data structures in Racket.
 
+![summary table of racket data structures: pair, list, hash table, association list, vector, structure type](https://i.imgur.com/QgziQ3I.png)
+
+Since the CS2613 assignments mostly deal with lists (and pairs by extension), these two will be described here in more detail. But first, boolean constants: `#t` is true and `#f` is false.
+
+
+
+### Pairs
+```racket
+(cons 1 2)  
+'(1 . 2) 
+> (cons (cons 1 2) 3)  
+'((1 . 2) . 3) 
+> (car (cons 1 2))  
+1 
+> (cdr (cons 1 2))  
+2 
+> (pair? (cons 1 2))  
+#t
+```
+
+Pairs arbitrarily join 2 values. You can do this by using [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29) . [`car`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._car%29%29) will return the first element, while [`cdr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cdr%29%29) returns the other element in a pair. [`pair?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._pair~3f%29%29) returns a boolean constant corresponding with whether not the given argument is a pair.
+
+### Lists
+```racket
+null  
+'() 
+> (cons 0 (cons 1 (cons 2 null)))  
+'(0 1 2) 
+> (list? null) 
+#t 
+> (list? (cons 1 (cons 2 null)))  
+#t 
+> (list? (cons 1 2))  
+#f
+```
+
+Lists are many pairs that create a linked list. It is recursively defined as either the empty list, or a pair with a value as the first element and a list as the second element. [`list?`]() checks if the given argument is a list, and [`null?`]() checks if the given argument is the empty list.
+
+For more information, see [here.](https://docs.racket-lang.org/reference/pairs.html)
+
+## Libraries
 
 # Supported paradigms
 According to [this page,](https://codedocs.org/what-is/racket-programming-language) Racket is a multi-paradigm programming language and supports the following paradigms:
@@ -48,7 +91,7 @@ More information about other supported paradigms can be found [here.](https://co
 # Under-the-hood
 Racket is a dialect of Lisp, or **List p**rocessing. Racket uses `malloc` and allocation functions provided by a garbage collector, according to [the documentation.](https://docs.racket-lang.org/inside/im_memoryalloc.html) An older implementation of Racket called BC is known to have their compiler and runtime written in C ([source](https://docs.racket-lang.org/guide/performance.html#%28tech._c%29)). It also features a just-in-time compiler and garbage collector.
 
-# (Very) useful resources
+# Useful resources
 The [documentation](https://docs.racket-lang.org) itself.
 
 [Here](https://learnxinyminutes.com/docs/racket/) is an immensely helpful resource that a beginner learning the ropes should always keep open.
