@@ -43,3 +43,20 @@ row = T(1,:) % first row     1 5
 Additional functionality can be added to MATLAB by using [add-ons.](https://www.mathworks.com/help/matlab/matlab_env/get-add-ons.html) 
 
 For instance, the Curve Fitting Toolbox (found [here](https://www.mathworks.com/products/curvefitting.html)) allows one to fit a best-fit line to a set of data points (which you will do for question 2 of the assignment).
+
+# Supported paradigms
+According to [this page,](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) MATLAB supports multiple programming paradigms.
+
+### Functional programming
+With support of anonymous functions, functional programming is possible in MATLAB. [This page](https://blogs.mathworks.com/loren/2013/01/10/introduction-to-functional-programming-with-anonymous-functions-part-1/) is a nice starting point.
+
+### Procedural programming
+In MATLAB, one can write programs as a bunch of steps, with each step invoking a written function that carries out the desired process. [The documentation](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html) also confirms its support for procedural programming.
+
+### Object-oriented programming (OOP)
+MATLAB supports creating more classes, and its documentation has [several pages dedicated to object-oriented programming.](https://www.mathworks.com/help/matlab/object-oriented-programming.html)
+
+# Under-the-hood
+
+
+# Useful resources
