@@ -3,11 +3,38 @@
 MATLAB has [quite a variety of data types.](https://www.mathworks.com/help/matlab/data-types.html) At times, [the documentation refers to them as classes. ](https://www.mathworks.com/help/matlab/matlab_prog/fundamental-matlab-classes.html) This page will only go into more detail for data types relevant to completing assignments in CS2613.
 ### Numeric types
 ```matlab
-s = 1.41421356237   % default
+c = 1.41421356237   % default
 a = uint8(8)
 b = int8(-5)
 ```
 Numeric values can be stored as signed integers, unsigned integers, single-precision floating-point numbers, and double-precision floating-point numbers. If a type is not specified upon variable creation, MATLAB creates a [double](https://www.mathworks.com/help/matlab/ref/double.html) by default. The other numeric types may be used if one wishes to save memory, according to [the documentation. ](https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html#brh72ex-37)
 
+For more information, see [here.](https://www.mathworks.com/help/matlab/numeric-types.html)
+
 ### Characters and strings
-According to [the documentation, ](https://www.mathworks.com/help/matlab/characters-and-strings.html) MATLAB can store text values in either character arrays or strings. Character arrays are created by using single quotes (`'`), while strings are created with double quotes (`"`). One difference between the two is that access for individual characters only works for character arrays and not strings ([source](https://www.mathworks.com/matlabcentral/answers/361783-what-are-the-internal-differences-between-matlab-strings-and-character-arrays#answer_287187)). I did the CS2613 assignments using double quotes just fine before being aware of this difference, so this should be the least of our worries (so far). 
+```matlab
+chr = 'This is a character array'
+str = "This is a string"
+```
+According to [the documentation, ](https://www.mathworks.com/help/matlab/characters-and-strings.html) MATLAB can store text values in either character arrays or strings. Character arrays are created by using single quotes (`'`), while strings are created with double quotes (`"`). One difference between the two is that access for individual characters only works for character arrays and not strings ([source](https://www.mathworks.com/matlabcentral/answers/361783-what-are-the-internal-differences-between-matlab-strings-and-character-arrays#answer_287187)). I did the CS2613 assignments using double quotes just fine before being aware of this difference, so we need not worry about this for now.
+
+For more information about these data types, see [here.](https://www.mathworks.com/help/matlab/characters-and-strings.html)
+
+### Tables
+```matlab
+c1 = [1 2 3 4]
+c2 = [5 6 7 8]
+T = table(c1, c2)
+```
+This ubiquitous data type allows one to work closely with data. Different data types can be stored in a table, but the number of rows in columns (variables) must be the same. Data from an external file (say, a `.csv` file) can be loaded into a table using [`readtable`](https://www.mathworks.com/help/matlab/ref/readtable.html).
+
+To access a row or column, use `:`. One thing to note is that *indexing in MATLAB starts from 1.* Example:
+```matlab
+c1 = [1 2 3 4]
+c2 = [5 6 7 8]
+T = table(c1, c2)
+
+col = T(:,1) % first column  1 2 3 4
+row = T(1,:) % first row     1 5
+```
+ 
