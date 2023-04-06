@@ -1,1 +1,10 @@
-This
+# Data structures & libraries
+## Data structures
+MATLAB has [quite a variety of data types.](https://www.mathworks.com/help/matlab/data-types.html) At times, [the documentation refers to them as classes. ](https://www.mathworks.com/help/matlab/matlab_prog/fundamental-matlab-classes.html) This page will only go into more detail for data types relevant to completing assignments in CS2613.
+### Numeric types
+```matlab
+s = 1.41421356237   % default
+a = uint8(8)
+b = int8(-5)
+```
+Numeric values can be stored as signed integers, unsigned integers, single-precision floating-point numbers, and double-precision floating-point numbers. If a type is not specified upon variable creation, MATLAB creates a [double](https://www.mathworks.com/help/matlab/ref/double.html) by default. The other numeric types may be used if one wishes to save memory, according to [the documentation. ](https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html#brh72ex-37)
