@@ -1,3 +1,28 @@
+# Preamble
+I had a very brief encounter with MATLAB as an introductory CS course during my first year, where the instructor only touched on very rudimentary concepts. Now that I get to look at it again more than two years later, it is no different from learning a new programming language entirely.
+
+# Syntax and semantics
+Here are some things I have noticed along the way while learning to use Racket:
+
+### Less focus on data types... until you need it for something
+When you create a new variable, you do not specify what data type the variable is. In many cases, this will do just fine. However, situations arise when you need to process a variable using a function specific to a certain data type. In that case, [the many data type conversion functions](https://www.mathworks.com/help/matlab/data-type-conversion.html) can and will help you. Example of creating variables:
+```matlab
+n = 50
+f = 1.41421356237
+types = "animals"
+vars = [1 2 3 4 5]
+```
+Also, according to [MATLAB's documentation, ](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html) every variable in MATLAB is a multidimensional array.
+
+### Graphs, plots, & charts? Is this CS or Statistics?
+![example of figure output in matlab](https://i.imgur.com/rM7uuzY.png)
+
+According to MATLAB's developer itself, MATLAB stands for MATrix LABoratory and is designed for scientists and engineers. Their field of work involves working with a considerable amount of data, hence the support for `plot()`, `pie()` and the like. Fortunately, this means adding labels and legends to figures is pretty straightforward as well.
+
+### Typical and standard syntax overall
+Other than that, MATLAB's syntax is pretty standard: use semicolons (`;`) after each line of code, declare variables before using them, etc. If you have ever used Python before, you should have no problems here.
+
+
 # Data structures & libraries
 ## Data structures
 MATLAB has [quite a variety of data types.](https://www.mathworks.com/help/matlab/data-types.html) At times, [the documentation refers to them as classes. ](https://www.mathworks.com/help/matlab/matlab_prog/fundamental-matlab-classes.html) This page will only go into more detail for data types relevant to completing assignments in CS2613.
@@ -83,6 +108,12 @@ MATLAB is a scripting language and an interpreted language. ([source](https://ww
 
 # Useful resources
 [MATLAB's documentation](https://www.mathworks.com/help/matlab/) is usually the first thing you should consult.
+
+Every once in a while, do...
+```matlab
+clear; clc;
+```
+...to clean up your workspace.
 
 To print something (e.g. a string), use `disp()`.
 
