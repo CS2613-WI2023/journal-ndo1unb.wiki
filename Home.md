@@ -6,4 +6,4 @@
 
 [Racket](https://github.com/CS2613-WI2023/journal-ndo1unb/wiki/Racket)
 
-MATLAB/Octave
+[MATLAB/Octave](https://github.com/CS2613-WI2023/journal-ndo1unb/wiki/MATLAB-Octave)
