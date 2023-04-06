@@ -37,6 +37,7 @@ T = table(c1, c2)
 col = T(:,1) % first column  1 2 3 4
 row = T(1,:) % first row     1 5
 ```
+For more information regarding tables, see [here.](https://www.mathworks.com/help/matlab/tables.html)
 ## Libraries
 ![image of MATLAB interface where you can search and download add-ons](https://i.imgur.com/0VubEEv.png)
 
