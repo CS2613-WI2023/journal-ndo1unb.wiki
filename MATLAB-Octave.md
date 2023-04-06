@@ -48,15 +48,49 @@ For instance, the Curve Fitting Toolbox (found [here](https://www.mathworks.com/
 According to [this page,](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) MATLAB supports multiple programming paradigms.
 
 ### Functional programming
-With support of anonymous functions, functional programming is possible in MATLAB. [This page](https://blogs.mathworks.com/loren/2013/01/10/introduction-to-functional-programming-with-anonymous-functions-part-1/) is a nice starting point.
+With support of anonymous functions, functional programming is possible in MATLAB. [This page](https://blogs.mathworks.com/loren/2013/01/10/introduction-to-functional-programming-with-anonymous-functions-part-1/) is a nice starting point. An example of an anonymous function:
+```matlab
+sqr = @(x) x.^2;
+```
 
 ### Procedural programming
-In MATLAB, one can write programs as a bunch of steps, with each step invoking a written function that carries out the desired process. [The documentation](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html) also confirms its support for procedural programming.
+In MATLAB, one can write programs as a bunch of steps, with each step invoking a written function that carries out the desired process. [The documentation](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html) also confirms its support for procedural programming. An example:
+```matlab
+input = 3;  % steps
+input = addtwo(input);
+input = subtwo(input);
+disp(input);
+
+function A = addtwo(n)  % functions involved in steps
+A = n + 2;
+end
+
+function B = subtwo(n)
+B = n - 2;
+end
+```
 
 ### Object-oriented programming (OOP)
 MATLAB supports creating more classes, and its documentation has [several pages dedicated to object-oriented programming.](https://www.mathworks.com/help/matlab/object-oriented-programming.html)
 
 # Under-the-hood
+MATLAB is a scripting language and an interpreted language. ([source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html)) When a line is entered into MATLAB's command-line window, the interpreter immediately works to execute it. This is useful for further testing right after running a script. 
 
+[MATLAB's page](https://www.mathworks.com/products/matlab/performance.html) states that it uses just-in-time compilation. 
+
+[The documentation](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html) also has a good write-up on how MATLAB's memory allocation works.
 
 # Useful resources
+[MATLAB's documentation](https://www.mathworks.com/help/matlab/) is usually the first thing you should consult.
+
+To print something (e.g. a string), use `disp()`.
+
+If your code is supposed to plot 2 or more curves/figures and your figure window only shows one, make sure...
+```matlab
+hold on;
+```
+...is present after your first `plot()`.
+
+When you are having trouble subscripting into an array or a table, be sure to check out [the various "2" functions for data type conversion.](https://www.mathworks.com/help/matlab/data-type-conversion.html)
+
+Sometimes, you will have to look on [Stack Overflow](https://stackoverflow.com/questions/tagged/matlab) for an answer to a problem.
