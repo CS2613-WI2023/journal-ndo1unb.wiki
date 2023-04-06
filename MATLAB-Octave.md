@@ -38,6 +38,8 @@ col = T(:,1) % first column  1 2 3 4
 row = T(1,:) % first row     1 5
 ```
 ## Libraries
+![image of MATLAB interface where you can search and download add-ons](https://i.imgur.com/0VubEEv.png)
+
 Additional functionality can be added to MATLAB by using [add-ons.](https://www.mathworks.com/help/matlab/matlab_env/get-add-ons.html) 
 
 For instance, the Curve Fitting Toolbox (found [here](https://www.mathworks.com/products/curvefitting.html)) allows one to fit a best-fit line to a set of data points (which you will do for question 2 of the assignment).
